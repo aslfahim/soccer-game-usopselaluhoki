@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampung Cup — Street Soccer 3v3</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #171226;
+    min-height: 100%;
+    font-family: sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: min(1280px, 96vw);
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+    background: #c98f4e;
+  }
+  .caption {
+    color: #cfc8e8;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+    max-width: 900px;
+  }
+  .caption b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="caption"><b>Kampung Cup — Street Soccer 3v3.</b> Barefoot kids, a walled alley,
+wall bounces, chickens on the touchline and a two-minute match. You are the red
+team: WASD or arrows to run, SHIFT to sprint, SPACE to pass, Z or click to shoot.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
